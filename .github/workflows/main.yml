@@ -1,8 +1,9 @@
 name: First Workflow
 on: push
+
 jobs:
   first-job:
     runs-on: ubuntu-latest
     steps:
       - name: Print greering
-      - run: echo "Hello World from LabEx"
+        run: echo "Hello World from LabEx"
